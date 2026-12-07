@@ -1,3 +1,19 @@
+`0.9.1 <https://github.com/ansys/pyscadeone/releases/tag/v0.9.1>`_ - December 07, 2026
+======================================================================================
+
+.. tab-set::
+
+
+  .. tab-item:: Maintenance
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Release/0.9 to test release package
+          - `#75 <https://github.com/ansys/pyscadeone/pull/75>`_
+
+
 `0.9.1 <https://github.com/ansys/pyscadeone/releases/tag/v0.9.1>`_ - November 23, 2026
 ======================================================================================
 

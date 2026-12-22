@@ -58,7 +58,7 @@ doc = [
     "pytest-sphinx==0.7.1",
     "sphinx==9.1.1",
     "sphinx-autobuild==2025.8.25",
-    "sphinx-autodoc-typehints==3.17.10",
+    "sphinx-autodoc-typehints==3.17.12",
     "sphinx-copybutton==0.5.2",
     "sphinx-design==0.8.0",
     "sphinx-jinja==2.0.2",
@@ -68,7 +68,7 @@ checks = [
     "pre-commit==4.7.0",
     "pyrefly==1.5.3",
     "ruff==0.17.7",
-    "vale==3.29.0.0",
+    "vale==3.31.0.0",
 ]
 
 [project.urls]
